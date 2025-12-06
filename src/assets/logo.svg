@@ -1,0 +1,30 @@
+<svg width="242" height="242" viewBox="0 0 242 242" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-10" y="-10" width="262" height="262"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(5px);clip-path:url(#bgblur_1_3265_12962_clip_path);height:100%;width:100%"></div></foreignObject><g data-figma-bg-blur-radius="10">
+<g clip-path="url(#clip0_3265_12962)">
+<rect width="242" height="242" rx="121" fill="black" fill-opacity="0.9"/>
+<circle cx="121" cy="121" r="90.5" transform="rotate(-30 121 121)" stroke="url(#paint0_linear_3265_12962)" stroke-opacity="0.5"/>
+<circle cx="121.001" cy="121" r="63.9785" transform="rotate(-30 121.001 121)" stroke="url(#paint1_linear_3265_12962)" stroke-opacity="0.5"/>
+</g>
+<rect x="0.5" y="0.5" width="241" height="241" rx="120.5" stroke="url(#paint2_linear_3265_12962)" stroke-opacity="0.5"/>
+</g>
+<defs>
+<clipPath id="bgblur_1_3265_12962_clip_path" transform="translate(10 10)"><rect width="242" height="242" rx="121"/>
+</clipPath><linearGradient id="paint0_linear_3265_12962" x1="121" y1="212" x2="121" y2="30.0002" gradientUnits="userSpaceOnUse">
+<stop stop-color="#39D47A"/>
+<stop offset="0.5" stop-color="#009CD0"/>
+<stop offset="1" stop-color="#101010"/>
+</linearGradient>
+<linearGradient id="paint1_linear_3265_12962" x1="121.001" y1="185.479" x2="121.001" y2="56.5218" gradientUnits="userSpaceOnUse">
+<stop stop-color="#39D47A"/>
+<stop offset="0.5" stop-color="#009CD0"/>
+<stop offset="1" stop-color="#101010"/>
+</linearGradient>
+<linearGradient id="paint2_linear_3265_12962" x1="242" y1="242" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+<stop stop-color="#39D47A"/>
+<stop offset="1" stop-color="#009CD0"/>
+</linearGradient>
+<clipPath id="clip0_3265_12962">
+<rect width="242" height="242" rx="121" fill="white"/>
+</clipPath>
+</defs>
+</svg>

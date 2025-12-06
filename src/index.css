@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@keyframes shineMove {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+.gradient-background {
+  background: linear-gradient(93deg,#2c5a69,#144327,#0b2014);
+  background-size: 180% 180%;
+  animation: gradient-animation 3s ease infinite;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.bg-ai1 {
+background: linear-gradient(308deg, rgb(106, 120, 108) 0%, rgba(135, 121, 104, 1) 57%, rgba(37, 36, 37, 1) 100%);
+}
+
+.bg-ai2 {
+background: linear-gradient(308deg, rgb(90, 177, 103) 0%, rgb(100, 165, 100) 57%, rgba(37, 36, 37, 1) 100%);
+}
+
+.bg-ai3 {
+background: linear-gradient(308deg, rgb(68, 73, 143) 0%, rgb(153, 149, 207) 57%, rgba(37, 36, 37, 1) 100%);
+}
+
+.bg-ai4 {
+background: linear-gradient(308deg, rgb(84, 179, 97) 0%, rgb(216, 164, 216) 57%, rgb(45, 82, 61) 100%);
+}
+
+.bg-ai5 {
+  background: linear-gradient(308deg, rgb(64, 45, 173) 0%, rgb(171, 100, 173) 25%, rgba(37, 36, 37, 1) 80%);
+  }
+
+.bg-ai6 {
+background: linear-gradient(308deg, rgb(106, 120, 108) 0%, rgba(135, 121, 104, 1) 57%, rgba(37, 36, 37, 1) 100%);
+}
+
+.ai-div{
+background: linear-gradient(308deg, rgba(0, 0, 0, 0) 0%, rgba(204, 192, 169, 1) 57%);}
+
+.glassy{
+background: rgba(255, 255, 255, 0.16);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(13.3px);
+-webkit-backdrop-filter: blur(13.3px);
+border: 1px solid rgba(255, 255, 255, 1);
+}
+.glassy3  {
+background: rgba(99, 156, 128, 0.281);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(13.3px);
+-webkit-backdrop-filter: blur(13.3px);
+border: 1px solid rgba(255, 255, 255, 1);
+}
+.glassyPrice{
+background: rgba(255, 255, 255, 0.16);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(13.3px);
+-webkit-backdrop-filter: blur(13.3px);
+}
+.vs{
+background: #201F22;
+border: 2px solid gray;
+border-radius: 45px ;
+}
+
+.yearly{
+  background: linear-gradient(90deg,rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+
+}
+.shimmer {
+  pointer-events: none;
+  background: linear-gradient(
+    120deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.315) 50%,
+    transparent 100%
+  );
+  background-size: 200% 100%;
+  animation: shine 5s infinite linear;
+}
+
+@keyframes shine {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.AiChar{
+  background-image: url(/src/assets/purecircle.jpg);
+
+  background-repeat: no-repeat;
+  background-size: contain;
+background-position: center;
+}
+.footer{
+background-image: url(/src/assets/footer.jpg);
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+
+}
